@@ -1,0 +1,42 @@
+{
+  "drives": [
+    "C:",
+    "D:",
+    "E:"
+  ],
+  "excludes": [
+    "C:\\Windows",
+    "C:\\Program Files",
+    "C:\\Program Files (x86)",
+    "C:\\ProgramData\\Microsoft",
+    "$Recycle.Bin",
+    "System Volume Information",
+    "AppData\\Local\\Temp",
+    "AppData\\Local\\Microsoft\\Windows\\INetCache",
+    "AppData\\Local\\Microsoft\\Windows\\Explorer",
+    "AppData\\Local\\Packages",
+    "AppData\\Roaming\\Microsoft\\Windows\\Recent",
+    "pagefile.sys",
+    "hiberfil.sys",
+    "swapfile.sys",
+    "*.tmp",
+    "~$*"
+  ],
+  "buffer_size": 262144,
+  "watch_modify": false,
+  "events": {
+    "created": true,
+    "deleted": true,
+    "renamed": true,
+    "modified": false
+  },
+  "alert_enabled": true,
+  "alert_deleted": true,
+  "alert_created": false,
+  "alert_renamed": true,
+  "alert_interval": 3.0,
+  "alert_sound": true,
+  "alert_popup": false,
+  "minimize_to_tray": true,
+  "etw_process": true
+}

@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Runtime data
+data/events.db
+data/events.db-shm
+data/events.db-wal
+data/guard.log
+data/config.json.tmp
+*.tmp
+
+# IDE and editor
+.vscode/
+.idea/
+*.suo
+*.user
+*.swp
+
+# Operating system
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Exported files
+*.csv
